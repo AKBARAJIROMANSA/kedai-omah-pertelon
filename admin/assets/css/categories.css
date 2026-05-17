@@ -1,0 +1,10 @@
+@media (max-width: 640px) {
+	.admin-content .table {
+		min-width: 680px;
+	}
+
+	#categoryModal .modal-content {
+		width: min(96vw, 560px);
+		padding: 1rem;
+	}
+}

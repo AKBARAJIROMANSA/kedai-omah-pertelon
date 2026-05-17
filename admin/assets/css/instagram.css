@@ -1,0 +1,32 @@
+#instagramModal {
+    z-index: 1100;
+    position: fixed;
+    inset: 0;
+    width: 100vw !important;
+    max-width: none !important;
+    min-width: 0;
+    margin: 0 !important;
+    background-color: rgba(15, 23, 42, 0.62);
+}
+
+.admin-content > #instagramModal {
+    width: 100vw !important;
+    max-width: none !important;
+}
+
+#instagramModal.show {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.25rem;
+}
+
+#instagramModal .modal-content {
+    width: min(92vw, 540px);
+    max-width: 540px;
+    margin: 0 auto;
+    border-radius: 0.75rem;
+    box-shadow: 0 20px 48px rgba(2, 6, 23, 0.28);
+    max-height: calc(100vh - 2.5rem);
+    overflow-y: auto;
+}

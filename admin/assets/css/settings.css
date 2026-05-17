@@ -1,0 +1,39 @@
+@media (max-width: 640px) {
+    form.bg-white.rounded-lg.shadow.p-8,
+    .bg-white.rounded-lg.shadow.p-8 {
+        padding: 1.25rem !important;
+        max-width: 100% !important;
+    }
+
+    .grid.md\:grid-cols-2 {
+        grid-template-columns: 1fr !important;
+        gap: 1rem !important;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="url"],
+    input[type="number"],
+    textarea,
+    select {
+        font-size: 1rem !important;
+        padding: 0.75rem 1rem !important;
+    }
+
+    .flex.gap-2.justify-end {
+        flex-direction: column;
+        gap: 0.5rem !important;
+        align-items: stretch;
+    }
+
+    .flex.flex-col.sm\:flex-row.sm\:items-center.gap-3 {
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 0.5rem !important;
+    }
+
+    #heroBgPreviewImage {
+        height: 120px !important;
+    }
+}

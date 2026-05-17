@@ -1,0 +1,158 @@
+#productModal {
+    z-index: 1100;
+}
+
+/* Modal produk versi mini (desktop/tablet) */
+#productModal .modal-content {
+    width: min(92vw, 520px);
+    max-width: 520px;
+    border-radius: 0.75rem;
+    padding: 1.25rem 1.25rem 1rem;
+}
+
+#productModal h2 {
+    font-size: 1.35rem;
+    line-height: 1.25;
+}
+
+#productModal .product-modal-form .mb-4 {
+    margin-bottom: 0.75rem;
+}
+
+#productModal .product-modal-form label {
+    margin-bottom: 0.35rem !important;
+    font-size: 0.95rem;
+}
+
+#productModal input[type="text"],
+#productModal input[type="number"],
+#productModal input[type="file"],
+#productModal select,
+#productModal textarea {
+    padding: 0.55rem 0.8rem !important;
+    font-size: 0.95rem;
+}
+
+#productModal textarea {
+    min-height: 110px;
+}
+
+#productModal .product-form-actions .btn {
+    min-height: 38px;
+    padding-top: 0.45rem;
+    padding-bottom: 0.45rem;
+}
+
+@media (max-width: 1023px) {
+    body.product-modal-open #productModal {
+        top: var(--admin-mobile-topbar-height) !important;
+        height: calc(100dvh - var(--admin-mobile-topbar-height)) !important;
+    }
+
+    body.product-modal-open #productModal.show {
+        align-items: flex-start;
+        justify-content: center;
+        padding-top: 0.5rem !important;
+        padding-bottom: 0.5rem !important;
+    }
+
+    body.product-modal-open #productModal .modal-content {
+        max-height: calc(100dvh - var(--admin-mobile-topbar-height) - 1rem) !important;
+        margin-top: 0 !important;
+    }
+}
+
+@media (max-width: 640px) {
+    .admin-content .admin-swipe-table {
+        overflow-x: auto !important;
+        overflow-y: visible !important;
+        -webkit-overflow-scrolling: touch;
+        touch-action: auto !important;
+        overscroll-behavior-x: contain;
+        overscroll-behavior-y: auto;
+    }
+
+    .admin-content .admin-swipe-table .table {
+        min-width: 760px !important;
+    }
+
+    .admin-content .product-crud-actions {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        min-width: max-content;
+    }
+
+    .admin-content .product-crud-actions a {
+        min-height: 38px;
+    }
+
+    #productModal {
+        padding: 0.5rem;
+        box-sizing: border-box;
+    }
+
+    #productModal.show {
+        align-items: flex-start;
+        justify-content: center;
+        padding-top: 0.5rem;
+        padding-bottom: 0.5rem;
+    }
+
+    #productModal .modal-content {
+        width: 100%;
+        max-width: 100%;
+        max-height: calc(100dvh - 6rem);
+        min-height: auto;
+        padding: 0.9rem;
+        border-radius: 0.85rem;
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    #productModal .product-modal-form {
+        display: flex;
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    #productModal h2 {
+        font-size: 1.15rem !important;
+    }
+
+    #productModal input[type="text"],
+    #productModal input[type="number"],
+    #productModal input[type="file"],
+    #productModal select,
+    #productModal textarea {
+        font-size: 16px !important;
+    }
+
+    #productModal .mb-4.flex.gap-4 {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    #productModal .product-modal-form .mb-4 {
+        margin-bottom: 0.65rem;
+    }
+
+    #productModal .product-form-actions {
+        position: sticky;
+        bottom: 0;
+        background: var(--admin-surface);
+        border-top: 1px solid var(--admin-border);
+        padding-top: 0.75rem;
+        padding-bottom: 0.25rem;
+        margin-top: 0.5rem;
+        flex-direction: column;
+        align-items: stretch;
+        z-index: 2;
+    }
+
+    #productModal .product-form-actions .btn {
+        width: 100%;
+        min-height: 42px;
+        justify-content: center;
+    }
+}

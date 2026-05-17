@@ -1,0 +1,17 @@
+@media (max-width: 640px) {
+	.admin-content .max-w-2xl {
+		max-width: 100% !important;
+	}
+
+	.admin-content .space-y-4 > * + * {
+		margin-top: 0.75rem;
+	}
+
+	.admin-content .flex.flex-col.gap-2.sm\:flex-row.sm\:items-center.sm\:gap-4 {
+		align-items: stretch;
+	}
+
+	.admin-content input[type="file"] {
+		font-size: 0.9rem;
+	}
+}

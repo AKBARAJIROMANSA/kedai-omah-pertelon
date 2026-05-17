@@ -1,0 +1,74 @@
+#testimonialsModal {
+    z-index: 1100;
+    position: fixed;
+    inset: 0;
+    width: 100vw !important;
+    max-width: none !important;
+    min-width: 0;
+    margin: 0 !important;
+    background-color: rgba(15, 23, 42, 0.62);
+}
+
+.admin-content > #testimonialsModal {
+    width: 100vw !important;
+    max-width: none !important;
+}
+
+#testimonialsModal.show {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.25rem;
+}
+
+#testimonialsModal .modal-content {
+    width: min(92vw, 540px);
+    max-width: 540px;
+    margin: 0 auto;
+    border-radius: 0.75rem;
+    box-shadow: 0 20px 48px rgba(2, 6, 23, 0.28);
+    max-height: calc(100vh - 2.5rem);
+    overflow-y: auto;
+}
+
+@media (max-width: 640px) {
+    .admin-content .testi-swipe-list {
+        display: block !important;
+        overflow: visible !important;
+        gap: 0 !important;
+        scroll-snap-type: none !important;
+        padding-bottom: 0 !important;
+    }
+
+    .admin-content .testi-swipe-list .testi-swipe-card {
+        width: 100% !important;
+        min-width: 100% !important;
+        max-width: 100% !important;
+        margin-bottom: 0.85rem !important;
+        scroll-snap-align: none;
+    }
+
+    .admin-content .testi-top-actions .btn,
+    .admin-content .testi-form-actions .btn,
+    .admin-content .testi-form-actions a {
+        width: 100%;
+        justify-content: center;
+        min-height: 42px;
+    }
+
+    .admin-content .testi-form-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .admin-content .testi-crud-actions {
+        width: 100%;
+        justify-content: flex-end;
+        flex-wrap: wrap;
+        gap: 0.5rem !important;
+    }
+
+    .admin-content .testi-crud-actions form {
+        display: inline-flex;
+    }
+}

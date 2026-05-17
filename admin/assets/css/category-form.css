@@ -1,0 +1,13 @@
+@media (max-width: 640px) {
+	.admin-content .max-w-2xl {
+		max-width: 100% !important;
+	}
+
+	.admin-content .space-y-4 > * + * {
+		margin-top: 0.75rem;
+	}
+
+	.admin-content .flex.flex-col.gap-2.pt-2.sm\:flex-row.sm\:justify-end {
+		align-items: stretch;
+	}
+}
